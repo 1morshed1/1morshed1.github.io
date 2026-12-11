@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://1morshed1.github.io/sitemap.xml
