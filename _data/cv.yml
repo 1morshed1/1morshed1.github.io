@@ -1,0 +1,106 @@
+cv:
+  name: Md. Morshed Jamal
+  label: Prospective PhD Applicant — Robotics & Machine Learning
+  email: morshedfahim87@gmail.com
+  location: Dhaka, Bangladesh
+  image: ""
+  summary: Perception, control and learning for autonomous robots; real-time multimodal perception on resource-constrained hardware; model efficiency for on-robot inference; and learning-based methods, including vision-language-action models, for manipulation and field robotics.
+
+  social_networks:
+    - network: GitHub
+      username: 1morshed1
+    - network: LinkedIn
+      username: morshed-fahim-8274553bb
+
+  sections:
+    Education:
+      - institution: Bangladesh University of Engineering and Technology (BUET)
+        location: Dhaka, Bangladesh
+        url: https://www.buet.ac.bd/
+        area: Mechanical Engineering
+        studyType: B.Sc.
+        start_date: 2019
+        end_date: 2024
+        courses: "Numerical Analysis, Vector Calculus & Matrices, Fundamentals of Electrical Engineering, Electro-Mechanical System Design, Engineering Mechanics"
+
+    Publications:
+      - title: "Closed-Loop Quantization Sensitivity Is Sequence-Specific: A Negative Result for SLAM-Aware Bit Allocation in Feed-Forward SLAM"
+        authors:
+          - Md. Morshed Jamal
+        publisher: Manuscript in preparation
+        releaseDate: 2026-12-01
+        summary: Per-component quantization sensitivity in feed-forward SLAM is sequence-specific and does not transfer across datasets, so SLAM-aware bit allocation gives no reliable gain over uniform quantization. Contributes a deterministic SLAM-evaluation methodology that separates signal from run-to-run noise.
+
+    Experience:
+      - company: ACI PLC
+        position: Full Stack AI Engineer
+        location: Dhaka, Bangladesh
+        start_date: 2026-01
+        end_date: Present
+        highlights:
+          - Real-time multimodal perception — a live inspection assistant streaming camera and microphone input to a vision-language model over WebSockets, with interruption handling and offline fallbacks.
+          - Multi-agent orchestration — a production LangGraph supervisor–specialist system coordinating 15+ agents and 55+ tools with human-in-the-loop gating and resumable async execution.
+          - Safety of AI systems acting on live data — prompt-injection detection, I/O guards, sensitive-field redaction, role-based access control, and two-phase confirmation for state-changing actions.
+          - Multilingual voice AI — a real-time voice platform (FastAPI, Twilio, streaming STT/TTS) for autonomous spoken task completion in Bangla and English.
+
+      - company: Shothik AI
+        position: Machine Learning Engineer
+        location: Dhaka, Bangladesh
+        start_date: 2024-07
+        end_date: 2025-12
+        highlights:
+          - Fine-tuned HRNet for human pose estimation, then applied pruning and quantization for resource-constrained deployment.
+          - Built enterprise retrieval-augmented generation platforms (FastAPI, FAISS, OpenAI embeddings) and benchmarked retrieval and generation quality.
+          - Built an MCP server for natural-language operations over production databases, and multimodal reporting combining vision models and geospatial APIs.
+
+      - company: Team Interplanetar (BUET Mars Rover Team)
+        position: Software Sub-team Member — Autonomous Robotics
+        location: Dhaka, Bangladesh
+        start_date: 2019
+        end_date: 2024
+        highlights:
+          - Real-time OpenCV perception with ArUco marker detection and pose estimation for autonomous navigation and object localization.
+          - ROS-based navigation and robotic-arm control integrating perception, planning and actuation.
+          - Deployed and optimized the pipelines on an NVIDIA Jetson Xavier NX under real-time, power and compute constraints.
+
+    Projects:
+      - name: Efficient Vision-Language-Action Policies — Quantization Study
+        summary: OpenVLA on LIBERO with INT8, INT4 and AWQ-INT4 post-training quantization.
+        highlights:
+          - Reproduced OpenVLA on LIBERO-Spatial and matched it with a LoRA fine-tune (86.0% vs 85.4% over 500 episodes; McNemar p = 0.83).
+          - Quantization preserves task success (INT8 86.2%, AWQ-INT4 85.6%); CUDA-graph capture cuts latency and energy to 69 ms / 27 J per action vs 177 ms / 50 J for bf16.
+      - name: Cross-Family Visual-SLAM Robustness Benchmark
+        summary: ORB-SLAM3, Photo-SLAM, GS-ICP and MASt3R-SLAM under seeded image and depth corruption; failures treated as first-class outcomes.
+        url: https://github.com/1morshed1/slam-robustness-benchmark
+      - name: Bengali Streaming ASR
+        summary: Fine-tuned a 0.6B streaming RNNT model for Bangladeshi Bengali on 4×A100 GPUs with a custom 2,048-piece SentencePiece tokenizer; 19.3% WER.
+      - name: Mars Rover Autonomy in ROS 2
+        summary: Split body/flight-computer rover simulation over a 100 Mb/s link; deterministic world generator; custom EKF and Nav2 slope-hazard costmap layer.
+        url: https://github.com/1morshed1/mars-rover-ros2
+
+    Awards:
+      - title: European Rover Challenge 2022 — 8th of 64 teams onsite, 4th of 28 remote
+        date: 2022-09-01
+        awarder: European Rover Challenge
+        summary: Team Interplanetar's best-ever result.
+      - title: University Rover Challenge 2023 — international finalist
+        date: 2023-06-01
+        awarder: The Mars Society
+        summary: With Team Interplanetar (BUET).
+
+    Skills:
+      - name: Robotics
+        icon: fa-solid fa-robot
+        keywords: "ROS, ROS 2, Nav2, Gazebo, OpenCV, ArUco pose estimation, NVIDIA Jetson, robotic-arm control"
+      - name: Machine Learning
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, NVIDIA NeMo, Hugging Face, fine-tuning, pruning and quantization, evaluation and benchmarking"
+      - name: Learning for Robotics
+        icon: fa-solid fa-microchip
+        keywords: "Vision-language-action models (OpenVLA, LeRobot), visual SLAM (MASt3R-SLAM, ORB-SLAM3), post-training quantization, LIBERO"
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, C++, Go, SQL, TypeScript, Java"
+      - name: Systems
+        icon: fa-solid fa-server
+        keywords: "Docker, Kubernetes, Linux, Git, CI/CD, FastAPI, WebSockets, PostgreSQL"
